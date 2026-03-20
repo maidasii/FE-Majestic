@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Majestic Rechnungsprogramm — Rechnungen einfach, professionell, rechtssicher</title>
+    <meta
+      name="description"
+      content="Majestic Rechnungsprogramm: XRechnung, ZUGFeRD, DATEV, Mahnwesen und KI-Assistent in einer modernen SaaS-Lösung für deutsche KMUs."
+    />
+    <link rel="preconnect" href="https://fonts.bunny.net" />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700,800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="nav container">
+        <a class="logo" href="#top" aria-label="Majestic Startseite">
+          <svg viewBox="0 0 64 64" class="logo-crown" aria-hidden="true">
+            <path
+              d="M8 48h48l-3-24-12 9-9-18-9 18-12-9z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4"
+              stroke-linejoin="round"
+            />
+            <path d="M14 52h36" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+          </svg>
+          <span>Majestic</span>
+        </a>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Navigation öffnen">
+          <i data-lucide="menu"></i>
+        </button>
+
+        <div class="nav-links-wrap" id="navDrawer">
+          <a href="#funktionen">Funktionen</a>
+          <a href="#branchen">Branchen</a>
+          <a href="#preise">Preise</a>
+          <a href="#faq">FAQ</a>
+          <div class="nav-cta">
+            <a class="btn btn-ghost" href="#">Anmelden</a>
+            <button class="btn btn-primary open-modal">Kostenlos testen</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-mesh" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">Majestic Rechnungsprogramm</p>
+            <h1 class="hero-title" aria-label="Rechnungen schreiben. Einfach. Professionell. Rechtssicher.">
+              <span class="word reveal">Rechnungen</span>
+              <span class="word reveal">schreiben.</span>
+              <span class="word reveal">Einfach.</span>
+              <span class="word reveal">Professionell.</span>
+              <span class="word reveal">Rechtssicher.</span>
+            </h1>
+            <p class="hero-sub reveal">
+              Das Rechnungsprogramm für kleine Unternehmen in Deutschland. XRechnung, ZUGFeRD, Mahnwesen,
+              KI-Assistent — alles in einer App.
+            </p>
+            <div class="hero-actions reveal">
+              <button class="btn btn-primary btn-xl open-modal">Jetzt kostenlos starten →</button>
+              <a class="text-link" href="#funktionen">Demo ansehen ↓</a>
+            </div>
+            <p class="subtext reveal">3 Tage kostenlos. Keine Kreditkarte nötig.</p>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="browser-frame tilt">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-stage">
+                <article class="mockup-screen active">
+                  <h3>Dashboard</h3>
+                  <div class="mockup-chart"></div>
+                  <ul>
+                    <li>Umsatz heute: <strong>2.480 €</strong></li>
+                    <li>Offene Posten: <strong>7</strong></li>
+                    <li>Überfällige Rechnungen: <strong>2</strong></li>
+                  </ul>
+                </article>
+                <article class="mockup-screen">
+                  <h3>Rechnung R-2026-104</h3>
+                  <p>Kunde: Gärtnerei Müller</p>
+                  <p>Positionen: 12 Artikel</p>
+                  <p class="highlight">XRechnung UBL 2.1 validiert ✓</p>
+                </article>
+                <article class="mockup-screen">
+                  <h3>KI-Bestellassistent</h3>
+                  <p class="ai-input">„200 Primula an K-001“</p>
+                  <p>Vorschlag erstellt: Rechnung + Lieferschein</p>
+                  <p class="highlight">Bereit zum Versand per E-Mail</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container trust-badges reveal">
+          <span><i data-lucide="badge-check"></i>XRechnung &amp; ZUGFeRD konform</span>
+          <span><i data-lucide="calculator"></i>DATEV-Export</span>
+          <span><i data-lucide="shield-check"></i>DSGVO-konform</span>
+          <span><i data-lucide="server-cog"></i>Hosted in Deutschland</span>
+          <span><i data-lucide="sparkles"></i>3 Tage kostenlos</span>
+        </div>
+      </section>
+
+      <section class="section social-proof" id="vertrauen">
+        <div class="container">
+          <h2 class="section-title reveal">Vertrauen von Unternehmen in ganz Deutschland</h2>
+          <div class="counter-row">
+            <article class="counter-card reveal">
+              <p class="counter" data-target="500">0</p>
+              <span>Rechnungen erstellt</span>
+            </article>
+            <article class="counter-card reveal">
+              <p class="counter" data-target="100">0</p>
+              <span>Unternehmen</span>
+            </article>
+            <article class="counter-card reveal">
+              <p class="counter" data-target="6">0</p>
+              <span>Branchen</span>
+            </article>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p class="quote">„Endlich ein Rechnungsprogramm, das Pflanzenpässe versteht!“</p>
+              <div class="author">
+                <div class="avatar"></div>
+                <div>
+                  <strong>Gärtnerei Müller</strong>
+                  <span>Gartenbau</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card reveal">
+              <p class="quote">„XRechnung-Versand an Behörden war noch nie so einfach.“</p>
+              <div class="author">
+                <div class="avatar"></div>
+                <div>
+                  <strong>Handwerksbetrieb Schmidt</strong>
+                  <span>Handwerk</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card reveal">
+              <p class="quote">„Die DATEV-Exporte sparen uns jeden Monat Stunden in der Buchhaltung.“</p>
+              <div class="author">
+                <div class="avatar"></div>
+                <div>
+                  <strong>Rheinland Handel GmbH</strong>
+                  <span>Handel</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section features" id="funktionen">
+        <div class="container">
+          <h2 class="section-title reveal">Alles was Ihr Unternehmen braucht</h2>
+          <p class="section-subtitle reveal">Von der Rechnung bis zum DATEV-Export — in einer App.</p>
+
+          <div class="features-layout">
+            <div class="feature-grid">
+              <button class="feature-card reveal active" data-feature="invoice">
+                <span class="icon-bg"><i data-lucide="file-text"></i></span>
+                <h3>Rechnungen &amp; Lieferscheine</h3>
+                <p>Professionelle Dokumente in Sekunden mit Auto-Nummerierung und MwSt-Sätzen.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="customers">
+                <span class="icon-bg"><i data-lucide="users"></i></span>
+                <h3>Kundenverwaltung</h3>
+                <p>Alle Kundendaten zentral inklusive Leitweg-ID und Umsatzhistorie.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="products">
+                <span class="icon-bg"><i data-lucide="package"></i></span>
+                <h3>Produktkatalog</h3>
+                <p>Artikel, Gebindegrößen und Excel-Import mit schneller Suche.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="xrechnung">
+                <span class="icon-bg"><i data-lucide="building-2"></i></span>
+                <h3>XRechnung &amp; ZUGFeRD</h3>
+                <p>E-Rechnungen nach deutschem Standard inkl. PDF/A-3 Archivierung.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="mahnung">
+                <span class="icon-bg"><i data-lucide="alarm-triangle"></i></span>
+                <h3>Mahnwesen</h3>
+                <p>3-stufiges Mahnsystem mit automatischer Erkennung und Versand.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="ai">
+                <span class="icon-bg"><i data-lucide="bot"></i></span>
+                <h3>KI-Bestellassistent</h3>
+                <p>Natürliche Spracheingabe erstellt automatisch Rechnung und Lieferschein.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="analytics">
+                <span class="icon-bg"><i data-lucide="bar-chart-3"></i></span>
+                <h3>Dashboard &amp; Auswertungen</h3>
+                <p>Umsatzentwicklung, Monatsvergleich und offene Posten auf einen Blick.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="datev">
+                <span class="icon-bg"><i data-lucide="calculator"></i></span>
+                <h3>DATEV-Export</h3>
+                <p>SKR03-konforme Buchungssätze, filterbar nach Monat, Quartal und Jahr.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="passport">
+                <span class="icon-bg"><i data-lucide="leaf"></i></span>
+                <h3>EU-Pflanzenpässe</h3>
+                <p>EU-konforme Pflanzenpässe nach VO 2016/2031 direkt auf Dokumenten.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="mail">
+                <span class="icon-bg"><i data-lucide="send"></i></span>
+                <h3>E-Mail-Versand</h3>
+                <p>Dokumente direkt aus Majestic mit Ihrer Firmenadresse versenden.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="templates">
+                <span class="icon-bg"><i data-lucide="palette"></i></span>
+                <h3>Dokumentvorlagen</h3>
+                <p>Logo, Schrift, Farben und Spalten individuell anpassbar.</p>
+              </button>
+              <button class="feature-card reveal" data-feature="backup">
+                <span class="icon-bg"><i data-lucide="database-backup"></i></span>
+                <h3>Backup &amp; Datenexport</h3>
+                <p>Komplettes JSON-Backup jederzeit mit voller Datenkontrolle.</p>
+              </button>
+            </div>
+            <aside class="feature-preview reveal" id="featurePreview">
+              <h3>Rechnungen &amp; Lieferscheine</h3>
+              <p>Auto-Nummerierung, mehrere Steuersätze und individuelle Zahlungsbedingungen.</p>
+              <div class="preview-window">
+                <div class="preview-head"></div>
+                <div class="preview-lines"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section industries" id="branchen">
+        <div class="container">
+          <h2 class="section-title reveal">Für jede Branche die richtige Lösung</h2>
+          <p class="section-subtitle reveal">Majestic passt sich an Ihr Geschäftsfeld an.</p>
+
+          <div class="industry-layout reveal">
+            <div class="industry-tabs" role="tablist" aria-label="Branchen">
+              <button class="industry-tab active" data-industry="gartenbau" role="tab" aria-selected="true">
+                <i data-lucide="sprout"></i> Gartenbau
+              </button>
+              <button class="industry-tab" data-industry="handel" role="tab" aria-selected="false">
+                <i data-lucide="store"></i> Handel
+              </button>
+              <button class="industry-tab" data-industry="handwerk" role="tab" aria-selected="false">
+                <i data-lucide="wrench"></i> Handwerk
+              </button>
+              <button class="industry-tab" data-industry="dienst" role="tab" aria-selected="false">
+                <i data-lucide="briefcase"></i> Dienstleistung
+              </button>
+              <button class="industry-tab" data-industry="gastro" role="tab" aria-selected="false">
+                <i data-lucide="utensils-crossed"></i> Gastronomie
+              </button>
+              <button class="industry-tab" data-industry="sonstige" role="tab" aria-selected="false">
+                <i data-lucide="clipboard-list"></i> Sonstige
+              </button>
+            </div>
+
+            <div class="industry-panel" id="industryPanel">
+              <h3>Gartenbau</h3>
+              <p>
+                Speziell für Gärtnereien, Baumschulen und Saatguthandel. Inklusive EU-Pflanzenpässen, botanischen
+                Namen, Rückverfolgung und Herkunftsland.
+              </p>
+              <div class="preview-window green">
+                <div class="preview-head"></div>
+                <div class="preview-lines"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing" id="preise">
+        <div class="container">
+          <h2 class="section-title reveal">Transparente Preise. Keine versteckten Kosten.</h2>
+          <p class="section-subtitle reveal">Monatlich kündbar. 3 Tage kostenlos. Keine Kreditkarte erforderlich.</p>
+
+          <div class="billing-toggle reveal" id="billingToggle">
+            <button class="active" data-interval="monthly">Monatlich</button>
+            <button data-interval="yearly">Jährlich (spare 20%)</button>
+            <span class="toggle-pill" aria-hidden="true"></span>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <h3>BASIS</h3>
+              <p class="price"><span data-plan="basis" data-monthly="19" data-yearly="15">19</span> € <small>/ Monat</small></p>
+              <p class="annual-note">bei jährlich: 180 €/Jahr</p>
+              <ul>
+                <li class="ok">Rechnungen &amp; Lieferscheine</li>
+                <li class="ok">Kunden- &amp; Produktverwaltung</li>
+                <li class="ok">EU-Pflanzenpässe</li>
+                <li class="ok">XRechnung &amp; ZUGFeRD</li>
+                <li class="ok">E-Mail-Versand</li>
+                <li class="ok">Backup &amp; Datenexport</li>
+                <li class="no">Dashboard</li>
+                <li class="no">Dokumentvorlagen</li>
+                <li class="no">Mahnwesen</li>
+                <li class="no">KI-Assistent</li>
+                <li class="no">DATEV-Export</li>
+              </ul>
+              <button class="btn btn-outline open-modal" data-plan="basis">Kostenlos testen</button>
+              <p class="price-sub">Ideal für Einzelunternehmer und Freelancer</p>
+            </article>
+
+            <article class="price-card recommended reveal">
+              <span class="badge">Beliebteste Wahl</span>
+              <h3>KOMFORT</h3>
+              <p class="price"><span data-plan="komfort" data-monthly="39" data-yearly="31">39</span> € <small>/ Monat</small></p>
+              <p class="annual-note">bei jährlich: 372 €/Jahr</p>
+              <ul>
+                <li class="ok">Alles aus Basis</li>
+                <li class="ok">Dashboard mit Umsatzanalyse</li>
+                <li class="ok">Individuelle Dokumentvorlagen</li>
+                <li class="ok">3-stufiges Mahnwesen</li>
+                <li class="ok">Monats-/Jahresvergleich</li>
+                <li class="ok">Branding</li>
+                <li class="no">KI-Bestellassistent</li>
+                <li class="no">DATEV-Export</li>
+              </ul>
+              <button class="btn btn-primary open-modal" data-plan="komfort">Kostenlos testen</button>
+              <p class="price-sub">Perfekt für wachsende Unternehmen</p>
+            </article>
+
+            <article class="price-card reveal">
+              <h3>PROFI</h3>
+              <p class="price"><span data-plan="profi" data-monthly="79" data-yearly="63">79</span> € <small>/ Monat</small></p>
+              <p class="annual-note">bei jährlich: 756 €/Jahr</p>
+              <ul>
+                <li class="ok">Alles aus Komfort</li>
+                <li class="ok">KI-Bestellassistent (GPT-4o)</li>
+                <li class="ok">DATEV-Export (SKR03)</li>
+                <li class="ok">Natürliche Spracheingabe</li>
+                <li class="ok">Automatische Rechnungserstellung</li>
+                <li class="ok">Intelligente Artikel-Erkennung</li>
+              </ul>
+              <button class="btn btn-outline open-modal" data-plan="profi">Kostenlos testen</button>
+              <p class="price-sub">Für Profis mit hohem Rechnungsvolumen</p>
+            </article>
+          </div>
+
+          <p class="pricing-footnote reveal">
+            Alle Preise zzgl. MwSt. · Jederzeit monatlich kündbar · 3 Tage kostenlos — danach automatisch Abo
+          </p>
+        </div>
+      </section>
+
+      <section class="section comparison" id="vergleich">
+        <div class="container">
+          <h2 class="section-title reveal">Vollständiger Funktionsvergleich</h2>
+          <div class="comparison-wrap reveal">
+            <table>
+              <thead>
+                <tr>
+                  <th>Funktion</th>
+                  <th>Basis</th>
+                  <th class="highlight-col">Komfort</th>
+                  <th>Profi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Rechnungen &amp; Lieferscheine</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>Kundenverwaltung</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>Produktverwaltung</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>EU-Pflanzenpässe*</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>XRechnung (UBL 2.1)</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>ZUGFeRD 2.3 (PDF/A-3)</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>E-Mail-Versand</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>Backup (JSON)</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>Excel-Import</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>Dashboard &amp; Statistiken</td><td>—</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>Dokumentvorlagen &amp; Branding</td><td>—</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>3-stufiges Mahnwesen</td><td>—</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>Kundendetailseite (Umsatz)</td><td>—</td><td class="highlight-col">✓</td><td>✓</td></tr>
+                <tr><td>KI-Bestellassistent (GPT-4o)</td><td>—</td><td class="highlight-col">—</td><td>✓</td></tr>
+                <tr><td>DATEV-Export (SKR03)</td><td>—</td><td class="highlight-col">—</td><td>✓</td></tr>
+                <tr><td>Natürliche Spracheingabe</td><td>—</td><td class="highlight-col">—</td><td>✓</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note reveal">* Pflanzenpässe nur in Branche „Gartenbau" sichtbar</p>
+        </div>
+      </section>
+
+      <section class="section how-it-works" id="ablauf">
+        <div class="container">
+          <h2 class="section-title reveal">In 3 Minuten startklar</h2>
+          <div class="steps reveal">
+            <article class="step">
+              <span class="step-number">1</span>
+              <h3>Registrieren</h3>
+              <p>Wählen Sie Plan, Branche und Firmennamen. Ihre Subdomain ist sofort aktiv.</p>
+            </article>
+            <article class="step">
+              <span class="step-number">2</span>
+              <h3>Einrichten</h3>
+              <p>Firmendaten, Logo, Bankverbindung eintragen und Daten per Excel importieren.</p>
+            </article>
+            <article class="step">
+              <span class="step-number">3</span>
+              <h3>Loslegen</h3>
+              <p>Erste Rechnung erstellen, XRechnung-konform versenden und direkt bezahlt werden.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section compliance" id="sicherheit">
+        <div class="container">
+          <h2 class="section-title reveal">Rechtssicher &amp; DSGVO-konform</h2>
+          <div class="compliance-grid">
+            <article class="compliance-card reveal">
+              <span class="icon-bg"><i data-lucide="shield-check"></i></span>
+              <h3>DSGVO-konform</h3>
+              <p>EU-Datenhaltung, Mandantentrennung und Datenexport jederzeit verfügbar.</p>
+            </article>
+            <article class="compliance-card reveal">
+              <span class="icon-bg"><i data-lucide="landmark"></i></span>
+              <h3>XRechnung-Standard</h3>
+              <p>UBL 2.1 konform mit Leitweg-ID-Unterstützung für Behördenaufträge.</p>
+            </article>
+            <article class="compliance-card reveal">
+              <span class="icon-bg"><i data-lucide="scroll-text"></i></span>
+              <h3>ZUGFeRD 2.3</h3>
+              <p>PDF/A-3, 10 Jahre Archivierung und Schrifteinbettung inklusive.</p>
+            </article>
+            <article class="compliance-card reveal">
+              <span class="icon-bg"><i data-lucide="book-open-check"></i></span>
+              <h3>DATEV-kompatibel</h3>
+              <p>SKR03-Kontenrahmen und CSV-Export für Steuerberater-Workflows.</p>
+            </article>
+            <article class="compliance-card reveal">
+              <span class="icon-bg"><i data-lucide="leaf"></i></span>
+              <h3>EU-Pflanzenpass</h3>
+              <p>EU-VO 2016/2031 mit Feldern A-D für lückenlose Rückverfolgbarkeit.</p>
+            </article>
+            <article class="compliance-card reveal">
+              <span class="icon-bg"><i data-lucide="lock-keyhole"></i></span>
+              <h3>Verschlüsselung</h3>
+              <p>HTTPS, JWT-Auth und Row Level Security für sensible Geschäftsdaten.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="container">
+          <h2 class="section-title reveal">Häufige Fragen</h2>
+          <div class="faq-list reveal" id="faqList">
+            <article class="faq-item open">
+              <button class="faq-question">Kann ich Majestic kostenlos testen? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Ja, 3 Tage kostenlos, keine Kreditkarte und monatlich kündbar.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Unterstützt Majestic XRechnung? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Ja, vollständig UBL 2.1 konform inklusive Leitweg-ID.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Was ist ZUGFeRD? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Ein europäischer E-Rechnungsstandard. Majestic erstellt PDF/A-3 im Comfort Level 2.3.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Brauche ich den Pflanzenpass? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Nur für Gartenbaubetriebe. Wird bei Branchenwahl automatisch freigeschaltet.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Kann ich meine Daten exportieren? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Ja: JSON-Backup, Excel-Export und DATEV-CSV.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Was passiert nach der Kündigung? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Ihr Account bleibt bis zum Periodenende aktiv. Vorher können Sie ein Backup sichern.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Wie funktioniert der KI-Bestellassistent? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Natürliche Spracheingabe, KI erkennt Kunde/Produkt/Menge und erstellt Rechnung plus Lieferschein.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Kann ich mehrere Benutzer anlegen? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Aktuell 1 User pro Mandant, Multi-User ist in Planung.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">Ist die Software DATEV-kompatibel? <i data-lucide="chevron-down"></i></button>
+              <div class="faq-answer"><p>Ja im Profi-Plan: SKR03 CSV-Export, flexibel filterbar.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section final-cta" id="starten">
+        <div class="container cta-shell reveal">
+          <h2>Bereit für professionelle Rechnungen?</h2>
+          <p>Starten Sie jetzt mit 3 Tagen kostenloser Testphase. Keine Kreditkarte erforderlich.</p>
+          <button class="btn btn-white btn-xl open-modal">Jetzt kostenlos starten →</button>
+          <div class="cta-links">
+            <a href="#preise">Preise ansehen</a>
+            <a href="#funktionen">Funktionen entdecken</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Produkt</h4>
+          <a href="#funktionen">Funktionen</a>
+          <a href="#preise">Preise</a>
+          <a href="#branchen">Branchen</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div>
+          <h4>Rechtliches</h4>
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+          <a href="#">AGB</a>
+          <a href="#">Cookies</a>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <a href="#faq">FAQ</a>
+          <a href="#">Kontakt</a>
+          <a href="mailto:support@majestic-ib.com">support@majestic-ib.com</a>
+        </div>
+        <div>
+          <h4>Unternehmen</h4>
+          <a href="#">Über uns</a>
+          <a href="#">Blog</a>
+        </div>
+      </div>
+      <p class="copyright">© 2025 Majestic Rechnungsprogramm. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <div class="modal-backdrop" id="registerModal" aria-hidden="true">
+      <div class="modal">
+        <button class="modal-close" id="modalClose" aria-label="Modal schließen">×</button>
+        <div class="progress-wrap">
+          <div class="progress-bar"><span id="progressFill"></span></div>
+          <p id="progressLabel">Schritt 1 von 4</p>
+        </div>
+
+        <form id="registerForm">
+          <section class="form-step active" data-step="1">
+            <h3>Plan wählen</h3>
+            <div class="plan-chooser">
+              <label><input type="radio" name="plan" value="basis" /> Basis</label>
+              <label><input type="radio" name="plan" value="komfort" checked /> Komfort</label>
+              <label><input type="radio" name="plan" value="profi" /> Profi</label>
+            </div>
+          </section>
+
+          <section class="form-step" data-step="2">
+            <h3>Firmendaten</h3>
+            <label>Firmenname
+              <input type="text" name="name" required />
+            </label>
+            <label>Firmen-Slug
+              <input type="text" name="slug" id="slugInput" required />
+              <small id="slugStatus">Verfügbarkeitsprüfung erfolgt automatisch.</small>
+            </label>
+            <label>Branche
+              <select name="industry" required>
+                <option value="Gartenbau">Gartenbau</option>
+                <option value="Handel">Handel</option>
+                <option value="Handwerk">Handwerk</option>
+                <option value="Dienstleistung">Dienstleistung</option>
+                <option value="Gastronomie">Gastronomie</option>
+                <option value="Sonstige">Sonstige</option>
+              </select>
+            </label>
+          </section>
+
+          <section class="form-step" data-step="3">
+            <h3>Account</h3>
+            <label>E-Mail
+              <input type="email" name="email" id="emailInput" required />
+              <small id="emailStatus">E-Mail wird in Echtzeit geprüft.</small>
+            </label>
+            <label>Abrechnungszeitraum</label>
+            <div class="mini-toggle" id="intervalToggle">
+              <label><input type="radio" name="interval" value="monthly" checked /> Monatlich</label>
+              <label><input type="radio" name="interval" value="yearly" /> Jährlich</label>
+            </div>
+          </section>
+
+          <section class="form-step" data-step="4">
+            <h3>Checkout</h3>
+            <p>
+              Nach dem Klick leiten wir zu Stripe Checkout weiter. 3 Tage Trial sind automatisch aktiv.
+            </p>
+            <ul class="checkout-meta">
+              <li>Zahlungsmethoden: Kreditkarte + SEPA</li>
+              <li>Subdomain: <strong id="domainPreview">ihre-firma.majestic-ib.com</strong></li>
+              <li>Nach Erfolg: <code>{slug}.majestic-ib.com/login?setup=success</code></li>
+            </ul>
+          </section>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-ghost" id="prevStep">Zurück</button>
+            <button type="button" class="btn btn-primary" id="nextStep">Weiter</button>
+            <button type="submit" class="btn btn-primary" id="checkoutBtn">Zu Stripe Checkout</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
